@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080c16">
+    <title>CubixHost</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080c16;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            background: #2459ff;
+            filter: blur(180px);
+            opacity: 0.13;
+            top: -250px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .container {
+            position: relative;
+            text-align: center;
+            width: 90%;
+            max-width: 700px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 5px;
+            margin-bottom: 90px;
+        }
+
+        .logo span {
+            color: #6289ff;
+        }
+
+        .badge {
+            display: inline-block;
+            border: 1px solid #263d75;
+            background: #101a31;
+            color: #82a2ff;
+            padding: 10px 18px;
+            border-radius: 50px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 8vw, 75px);
+            font-weight: 900;
+            letter-spacing: -3px;
+            line-height: 1.05;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, #5686ff, #9b78ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .description {
+            margin-top: 25px;
+            color: #929db3;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 17px 30px;
+            background: linear-gradient(135deg, #3976ff, #7255e9);
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 35px #416eff25;
+            transition: 0.25s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 40px #416eff55;
+        }
+
+        .loading {
+            width: 25px;
+            height: 25px;
+            border: 3px solid #26344f;
+            border-top: 3px solid #6992ff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin: 35px auto 15px;
+        }
+
+        .status {
+            color: #6f7e99;
+            font-size: 13px;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 25px;
+            color: #46516a;
+            font-size: 12px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                margin-bottom: 60px;
+            }
+
+            h1 {
+                letter-spacing: -2px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+
+        <div class="logo">
+            CUBIX<span>HOST</span>
+        </div>
+
+        <div class="badge">
+            ● GAME SERVER HOSTING
+        </div>
+
+        <h1>
+            Your servers.<br>
+            <span>Your world.</span>
+        </h1>
+
+        <p class="description">
+            Welcome to CubixHost.<br>
+            Powerful hosting. Endless possibilities.
+        </p>
+
+        <a class="button" href="https://panel.cubixhost.de">
+            Open Control Panel →
+        </a>
+
+        <div class="loading"></div>
+
+        <p class="status">
+            Redirecting to CubixHost Panel...
+        </p>
+
+        <footer>
+            © 2026 CubixHost
+        </footer>
+
+    </main>
+
+    <script>
+        setTimeout(() => {
+            window.location.href = "https://panel.cubixhost.de";
+        }, 2500);
+    </script>
+</body>
+</html>
